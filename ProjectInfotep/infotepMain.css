@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lexend';
+    font-weight: 500;
+}
+
+
+main {
+    margin-left: 450px;
+    align-items: center;
+    width: 700px;
+    height: 80vh;
+    border: solid blue;
+}
+
+header {
+border: solid rgb(97, 63, 63);
+
+
+}
+
+
+.form-section {
+    border: solid red;
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+}
+
+#text-from {
+    width: 600px;
+    height: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.Circle {
+    width: 1000px;
+    height: 1000px;
+    position: absolute;
+    left: 1300px;
+    top: -10px;
+    border-radius: 500px;
+    background-color: #001F6A;
+}
