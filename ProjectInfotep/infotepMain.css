@@ -1,62 +1,116 @@
-@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Lexend';
-    font-weight: 500;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
 }
 
-
-main {
-    margin-left: 450px;
-    align-items: center;
-    width: 700px;
-    height: 80vh;
-    border: solid blue;
-}
-
-header {
-border: solid rgb(97, 63, 63);
-
-
-}
-
-
-.form-section {
-    border: solid red;
+body {
     display: flex;
-    flex-direction: column;
-    height: 200px;
+    flex-direction: row;
 }
 
-#text-from {
-    width: 600px;
-    height: 30px;
+section{
+    width:280px;
+    height:100vh;
+    background:#1f2554;
+    padding:25px;
+    color:white;
+    display:flex;
+    flex-direction:column;
+}
+
+.text-profile{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:28px;
+    color:#fff;
+}
+
+.profile{
+    background:#3a406d;
+    border-radius:25px;
+    padding:20px;
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.profile1{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    margin-bottom:10px;
+}
+
+.profile h1{
+    font-size:16px;
+}
+
+.profile h3{
+    font-size:13px;
+    font-weight:normal;
+    color:#d0d0d0;
+}
+
+.profile-options,
+.profile-options2{
+    margin-bottom:25px;
+}
+
+.profile-options h1,
+.profile-options2 h1{
+    font-size:14px;
+    color:#cfcfcf;
+    margin-bottom:15px;
+    text-transform:uppercase;
+}
+
+.profile-options ul,
+.profile-options2 ul{
+    list-style:none;
+}
+
+.profile-options li,
+.profile-options2 li{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:12px 5px;
+    cursor:pointer;
+}
+
+.profile-options li i,
+.profile-options2 li i{
+    font-style:normal;
+}
+
+.profile-out{
+    margin-top:auto;
+    background:#ff7f3f;
+    border-radius:30px;
+    padding:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
 }
 
 
+.grid-contenedor {
+  display: grid;
+  /* Definimos 3 columnas: la del medio será más ancha */
+  grid-template-columns: 200px 1fr 1fr; 
+  /* Definimos el alto de las 3 filas */
+  grid-template-rows: 80px 300px 60px; 
+  /* Espacio entre las celdas */
+  gap: 10px; 
+  background-color: #f0f0f0;
+  padding: 10px;
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-.Circle {
-    width: 1000px;
-    height: 1000px;
-    position: absolute;
-    left: 1300px;
-    top: -10px;
-    border-radius: 500px;
-    background-color: #001F6A;
+#figurate {
+    width: 200px;
+    height: 100px;
+    background-color: aqua;
 }
